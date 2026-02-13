@@ -6,7 +6,7 @@
 - <Insert Name>
 
 ### Project Part 2 Deliverables
-* Product Backlog:
+* [[Product Backlog]]:
 > (Have all the user stories as GitHub issues on GitHub projects. Make sure all user stories have story points, and risk level. These requirements will likely change throughout the project so keep them up to date. Note which user stories will be released to half way checkpoint)
 
 * User Interface Mockups and Storyboard Sequences

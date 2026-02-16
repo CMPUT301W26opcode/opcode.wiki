@@ -6,7 +6,7 @@
 - <Insert Name>
 
 ### Project Part 2 Deliverables
-* [[Product Backlog]]:
+* [[Product Backlog]]
 * [[User Interface Mockups and Storyboard Sequences]]
 * [[CRC cards]]
 * [[Tool use]]

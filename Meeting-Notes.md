@@ -1,4 +1,4 @@
-Meeting #1 notes:
+Meeting #1:
 
 - Standup meetings start next week: show progress, any blocks.
 

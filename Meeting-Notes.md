@@ -4,7 +4,7 @@ Meeting #1:
 
 - Create UI mock-ups of your app.
 
-- storyboard sequences: flow of your app (for more info, visit https://ualberta-cmput301.github.io/projects/project_problem_descr.html).
+- Storyboard Sequences: flow of your app (for more info, see [project problem description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)).
 
 - Create CRC cards for the most anticipated classes: list collaborators.
 

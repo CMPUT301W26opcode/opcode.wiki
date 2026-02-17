@@ -3,6 +3,7 @@
 ### Team Members
 - Amir Seman
 - Vedant Patel
+- Michali Chester
 - <Insert Name>
 
 ### Project Part 2 Deliverables

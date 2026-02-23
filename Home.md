@@ -4,6 +4,7 @@
 - Amir Seman
 - Vedant Patel
 - Michali Chester
+- Stanley Li
 - <Insert Name>
 
 ### Project Part 2 Deliverables

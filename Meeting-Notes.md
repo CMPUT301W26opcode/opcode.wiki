@@ -25,3 +25,9 @@ Meeting #2:
 - Create CRC cards for part 2 (include the most important entities).
 
 - Start as early as possible.
+
+
+Meeting #3:
+
+- Part 3: 10 deliverables; address feedback, codebase of prototype (half of user stories ~23), code documentation (java docs and commets for all functions, interface, class), test cases (for every function), intent tests (for UI)), object-oriented (UML), product backlog (tracking user stories), UI mockups (only if major changes are made), sprint planning (record weekly plan for each member and user stories a team member worked on), in lab demo, proper github use.
+

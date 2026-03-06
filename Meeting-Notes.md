@@ -31,3 +31,13 @@ Meeting #3:
 
 - Part 3: 10 deliverables; address feedback, codebase of prototype (half of user stories ~23), code documentation (java docs and commets for all functions, interface, class), test cases (for every function), intent tests (for UI)), object-oriented (UML), product backlog (tracking user stories), UI mockups (only if major changes are made), sprint planning (record weekly plan for each member and user stories a team member worked on), in lab demo, proper github use.
 
+
+
+
+
+
+Meeting #4:
+
+- From now on, the TA will check individual work for each team member.
+- The TA will compute coefficients for each team member and team members with very low coeffcients will suffer grade losses.
+- No need to test database functionalities.

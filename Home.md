@@ -5,7 +5,8 @@
 - Vedant Patel
 - Michali Chester
 - Stanley Li
-- <Insert Name>
+- Bohdana
+- Ryan
 
 ### Project Part 2 Deliverables
 * [[Product Backlog]]

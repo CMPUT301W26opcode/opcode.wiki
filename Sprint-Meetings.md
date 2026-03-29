@@ -1,5 +1,5 @@
 ## Sprint #2 -  Monday,  March 23rd:
-### Discussion
+**Discussion**
 - Reduced the number of user stories
 - Assign and complete your user stories, strict deadline **this Friday** as next  week is reserved for testing and debugging
 - Reminder that Part 4 is due **next Friday**

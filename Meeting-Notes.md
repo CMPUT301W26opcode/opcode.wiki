@@ -41,3 +41,34 @@ Meeting #4:
 - From now on, the TA will check individual work for each team member.
 - The TA will compute coefficients for each team member and team members with very low coeffcients will suffer grade losses.
 - No need to test database functionalities.
+
+
+
+Meeting #7:
+
+Feedback:
+
+- UI mockups screwed up
+
+- Java docs missing (missing params, inconsistent)
+
+- Test cases did not work.
+
+- Failed unit tests.
+
+- Bad UML.
+
+- Product backlog.
+
+- Sprint planning, undocumented meetings.
+
+- Satisfactory demo
+
+- Inconsistent use of GitHub issues.
+
+
+PART 4 Expectations:
+- Deliverables: Addressing feedback, final codebase, runnable test cases (testing flow of logic), OOD (UML with all important classes and relationships), UI mockups, sprint planning (note of work distribution).
+
+Demo Date: April 9th.
+

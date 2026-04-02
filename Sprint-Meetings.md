@@ -3,7 +3,7 @@
 - Reduced the number of user stories
 - Assign and complete your user stories, strict deadline **this Friday** as next  week is reserved for testing and debugging
 - Reminder that Part 4 is due **next Friday**
-- Agreed that a single person should be responsible for UML and UI mock-up updates/changes
+- Agreed that a single person should be responsible for UML and UI mock-up updates/changes (assigned to Bohdana)
 - Addressed bugs that occurred during last week's demo, changes to the model are currently on  the `refactor` branch, will be merged later tonight
 - Reminder to add comments to classses/user stories you worked on
 

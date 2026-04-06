@@ -6,7 +6,7 @@
 - Michali Chester
 - Stanley Li
 - Bohdana
-- Ryan
+- Ryan Cullen
 
 ### Project Part 2 Deliverables
 * [[Product Backlog]]
@@ -14,8 +14,7 @@
 * [[CRC cards]]
 * [[Tool use]]
 
-### Project Part 3 Deliverables
-* TODO
 
 ### Project Part 4 Deliverables
-* TODO
+* [[UML]]
+* [[Sprint Meetings]]

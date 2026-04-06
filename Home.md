@@ -12,7 +12,6 @@
 * [[Product Backlog]]
 * [[User Interface Mockups and Storyboard Sequences]]
 * [[CRC cards]]
-* [[Tool use]]
 
 
 ### Project Part 4 Deliverables
